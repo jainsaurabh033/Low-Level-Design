@@ -10,6 +10,7 @@ A Collection of Low Level Design (LLD) concepts, design patterns, object-oriente
 - Observer Design Pattern
 - Factory Design Pattern
 - Decorator Design Pattern
+- Builder Design Pattern
 - ParkingLot System
 - TicTacToe System
 - Elevator System
