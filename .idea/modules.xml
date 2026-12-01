@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Low_Level_design.iml" filepath="$PROJECT_DIR$/.idea/Low_Level_design.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Low-Level-Design.iml" filepath="$PROJECT_DIR$/.idea/Low-Level-Design.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Low_Level_design/Low_Level_design.iml" filepath="$PROJECT_DIR$/Low_Level_design/Low_Level_design.iml" />
     </modules>
   </component>
 </project>
