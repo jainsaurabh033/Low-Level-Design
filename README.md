@@ -7,6 +7,7 @@ A Collection of Low Level Design (LLD) concepts, design patterns, object-oriente
 
 - SOLID Principles
 - Strategy Design Pattern
+- Adapter Design Pattern
 - Observer Design Pattern
 - Factory Design Pattern
 - Decorator Design Pattern
