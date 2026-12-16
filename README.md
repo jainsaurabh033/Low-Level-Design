@@ -13,8 +13,11 @@ A Collection of Low Level Design (LLD) concepts, design patterns, object-oriente
 - Decorator Design Pattern
 - Builder Design Pattern
 - Chain of Responsibility Design Pattern
+- State Design Pattern
 - ParkingLot System
 - TicTacToe System
 - Elevator System
 - Car Rental System
+- Movie Ticket Booking System
+- Vending Machine System
 - continue...
